@@ -6,7 +6,7 @@ from shapely.geometry import Point
 def get_demographic_context(lat: float, lng: float, raggio_metri: float, tipo_area: str) -> dict:
     """
     Interroga la mappa ISTAT e somma la popolazione residente 
-    usando un raggio dinamico derivato da Overpass API (urbana/suburbana/rurale).
+    usando un raggio dinamico derivato da Overpass API (urbana/rurale).
     """
     shapefile_folder = r"C:\Users\user\Downloads\R19_21\SHP"
     excel_data_2023 = r"C:\Users\user\Downloads\Comuni_2023\Comuni_2023\Catania_2023_sezioni.xlsx"
