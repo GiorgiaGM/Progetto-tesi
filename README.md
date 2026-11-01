@@ -29,7 +29,6 @@ La repository è organizzata nei seguenti componenti principali:
 ├── overpass_api.py        # Interrogazione Overpass/OSM per punti sensibili e scuole
 ├── elenco_idranti.py      # Gestione e mappatura delle risorse idriche e idranti
 ├── vvf.py                 # Modulo per il calcolo della stima d'intervento dei Vigili del Fuoco
-├── servizi_territorio.py  # Analisi di supporto dei servizi territoriali
 ├── .env                   # Variabili d'ambiente e token segreti (escluso da Git)
 ├── .env.example           # Modello di configurazione per le variabili d'ambiente
 ├── .gitignore             # File di configurazione per l'esclusione di file sensibili
