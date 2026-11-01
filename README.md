@@ -30,7 +30,6 @@ La repository è organizzata nei seguenti componenti principali:
 ├── elenco_idranti.py      # Gestione e mappatura delle risorse idriche e idranti
 ├── vvf.py                 # Modulo per il calcolo della stima d'intervento dei Vigili del Fuoco
 ├── servizi_territorio.py  # Analisi di supporto dei servizi territoriali
-├── simulazione.py         # Script per la simulazione e il test degli scenari
 ├── .env                   # Variabili d'ambiente e token segreti (escluso da Git)
 ├── .env.example           # Modello di configurazione per le variabili d'ambiente
 ├── .gitignore             # File di configurazione per l'esclusione di file sensibili
