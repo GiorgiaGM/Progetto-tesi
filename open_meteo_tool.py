@@ -3,8 +3,7 @@ import json
 
 def get_weather_context(lat: float, lon: float) -> dict:
     """
-    Interrogo l'API aperta di Open-Meteo per estrarre le metriche ambientali 
-    necessarie al Reasoning Layer.
+    Interrogo l'API aperta di Open-Meteo per estrarre le metriche ambientali.
     
     :param lat: Latitudine dell'evento d'emergenza
     :param lon: Longitudine dell'evento d'emergenza
