@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>ALERT-2026-001</identifier>
+  <sender>protezionecivile@ente.it</sender>
+  <sent>2026-11-04T08:00:00+01:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+    <info>
+        <category>Met</category>
+        <event>Allerta Idrogeologica Gialla</event>
+        <urgency>Immediate</urgency>
+        <severity>Moderate</severity>
+        <certainty>Observed</certainty>
+        <headline>Allerta gialla per temporali forti</headline>
+        <area>
+            <areaDesc>Area Tattica Epicentro epi_1790766994_MIC_EST</areaDesc>
+            <circle>37.524496605462296, 15.07103828239795 0.1</circle>
+        </area>
+    </info>
+</alert>
