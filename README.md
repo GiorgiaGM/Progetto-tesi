@@ -22,6 +22,7 @@ La repository è organizzata nei seguenti componenti principali:
 ├── File_allarme.xml       # File di allarme iniziale in formato standard CAP
 ├── file1.xml              # Esempio CAP (Alert): Allerta Idrogeologica Gialla
 ├── file2.xml              # Esempio CAP (Update): aggiornamento ad Allerta Idrogeologica Arancione
+├── file3.xml              # Esempio CAP (Update): attenuazione/rientro ad Allerta Idrogeologica Gialla
 ├── main.py                # Script principale di coordinamento ed esecuzione
 ├── database.py            # Modulo di connessione al database e salvataggio/recupero dei report
 ├── cerca_eventi.py        # Integrazione API PredictHQ per eventi di massa e assembramenti
