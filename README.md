@@ -1,4 +1,4 @@
-# DSS per la Protezione Civile - Catania
+# PROGETTAZIONE E SVILUPPO DI UN SISTEMA MULTI-AGENTE BASATO SU INTELLIGENZA ARTIFICIALE PER LA VALUTAZIONE DELL'IMPATTO DEGLI EVENTI CRITICI NELLE SMART CITY
 *Tesi di Laurea Magistrale in Ingegneria Informatica*
 
 Sistema di supporto alle decisioni (DSS) distribuito per la gestione e la valutazione d'impatto degli allarmi di protezione civile nel territorio comunale di Catania, basato sull'orchestrazione di workflow tramite **Dify** e sull'integrazione di dati geospaziali, demografici, meteorologici ed eventi in tempo reale.
