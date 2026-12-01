@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>ALERT-2026-003</identifier>
+  <sender>protezionecivile@ente.it</sender>
+  <sent>2026-11-04T10:30:00+01:00</sent>
+  <status>Actual</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <!-- Riferimento obbligatorio al messaggio precedente ALERT-2026-002 (criticità Arancione) -->
+  <references>protezionecivile@ente.it,ALERT-2026-002,2026-11-04T08:00:00+01:00</references>
+    <info>
+        <category>Met</category>
+        <event>Allerta Idrogeologica Gialla</event>
+        <urgency>Immediate</urgency>
+        <severity>Moderate</severity> <!-- Gravità in diminuzione -->
+        <certainty>Observed</certainty>
+        <headline>Rientro a livello GIALLO per temporali</headline>
+        <area>
+            <areaDesc>Area Tattica Epicentro epi_1790766994_MIC_EST</areaDesc>
+            <circle>37.524496605462296, 15.07103828239795 0.1</circle>
+        </area>
+    </info>
+</alert>
